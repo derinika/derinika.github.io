@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺视频破解板_九幺视频破解板下载安装_九幺视频播放器解析工具</title>
+<meta name="description" content="九幺视频破解板品牌官网，提供九幺视频破解板下载安装说明、播放器解析工具功能介绍、兼容性环境、常见问题解答与使用建议，助力用户了解九幺视频破解板的桌面端播放与级联解析特性。">
+<meta name="keywords" content="九幺视频破解板,九幺视频破解板下载安装,九幺视频播放器解析工具">
+<link rel="canonical" href="https://www.jiuyao-video.cn/">
+<meta property="og:title" content="九幺视频破解板_九幺视频破解板下载安装_九幺视频播放器解析工具">
+<meta property="og:description" content="九幺视频破解板品牌官网：桌面端播放、级联解析、格式兼容与安装说明一站式查看。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Organization",
+ "name":"九幺视频破解板",
+ "url":"https://www.jiuyao-video.cn/",
+ "logo":"https://www.jiuyao-video.cn/logo.png",
+ "description":"九幺视频破解板品牌官网，提供九幺视频播放器解析工具的产品介绍、下载安装指引与常见问题解答。",
+ "foundingDate":"2021-06-18",
+ "sameAs":["https://www.jiuyao-video.cn/about","https://www.jiuyao-video.cn/faq"]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"九幺视频破解板",
+ "url":"https://www.jiuyao-video.cn/",
+ "inLanguage":"zh-CN",
+ "potentialAction":{
+  "@type":"SearchAction",
+  "target":"https://www.jiuyao-video.cn/?s={search_term_string}",
+  "query-input":"required name=search_term_string"
+ }
+}
+</script>
+<style>
+:root{
+ --ink:#0f1b2d;
+ --ink-2:#33415c;
+ --muted:#6b7a90;
+ --brand:#1f6feb;
+ --brand-2:#00b3a4;
+ --brand-deep:#0b3d91;
+ --accent:#ff7a45;
+ --bg:#f4f7fb;
+ --card:#ffffff;
+ --line:#e2e9f3;
+ --radius:16px;
+ --shadow:0 10px 30px rgba(15,27,45,.08);
+ --shadow-lg:0 18px 50px rgba(15,27,45,.14);
+ --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+ margin:0;
+ font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+ color:var(--ink);
+ background:var(--bg);
+ line-height:1.75;
+ font-size:clamp(15px,.55rem + .55vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:1rem;min-height:66px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px;font-size:1.06rem;color:var(--ink);flex:0 0 auto}
+.brand .mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;box-shadow:0 6px 16px rgba(31,111,235,.35)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s}
+.nav a:hover{background:#eaf1fe;color:var(--brand-deep)}
+.nav a.active{color:var(--brand-deep);background:#e8f1ff}
+.hdr-search{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.hdr-search input{width:11.5rem;padding:.48rem .75rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.9rem;background:#fbfdff;transition:.2s}
+.hdr-search input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.burger{display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);border-radius:11px;background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{display:block;width:19px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0b1f3f 0%,#12325e 48%,#0e5a6d 100%);color:#eaf2ff}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;background:radial-gradient(circle at 50% 50%,rgba(0,179,164,.28),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2.6rem,5vw,4.2rem);position:relative;z-index:1}
+.hero h1{font-size:clamp(1.62rem,1.1rem + 2.3vw,2.7rem);line-height:1.32;margin:.5rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#7fe3d6}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:1.5px;color:#9dc4ff;border:1px solid rgba(157,196,255,.4);padding:.28rem .8rem;border-radius:999px}
+.hero p.lead{color:#cbd9ee;font-size:clamp(.95rem,.85rem+.35vw,1.06rem);max-width:34rem;margin:0 0 1.5rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.22s;text-align:center;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3b8bff);color:#fff;box-shadow:0 10px 26px rgba(31,111,235,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(31,111,235,.5);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf2ff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem;max-width:32rem}
+.hero-stats dt{font-size:1.35rem;font-weight:800;color:#fff}
+.hero-stats dd{margin:.15rem 0 0;font-size:.82rem;color:#a9bede}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.16)}
+.hero-badge{position:absolute;left:-.3rem;bottom:-1rem;background:#fff;color:var(--ink);border-radius:14px;padding:.6rem .95rem;font-size:.8rem;font-weight:600;box-shadow:var(--shadow-lg);display:flex;gap:.5rem;align-items:center}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(0,179,164,.18)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.28rem,.95rem+1.05vw,1.8rem);margin:.3rem 0 .6rem;letter-spacing:.4px}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{font-size:.78rem;letter-spacing:2px;color:var(--brand);font-weight:700;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9dcff}
+.card h3{margin:.55rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e8f1ff,#d6f5f1);color:var(--brand-deep);font-size:1.15rem;font-weight:700}
+
+/* feature rows */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feat.rev .feat-media{order:2}
+.feat-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.feat h2{font-size:clamp(1.2rem,.95rem+.95vw,1.65rem);margin:.3rem 0 .8rem}
+.feat p{color:var(--ink-2)}
+.tick{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.tick li{position:relative;padding-left:1.6rem;color:var(--ink-2);font-size:.94rem}
+.tick li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800}
+
+/* tabs / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:#b9d2ff;color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.3)}
+.search-inline{flex:1 1 15rem;display:flex}
+.search-inline input{flex:1;padding:.5rem .85rem;border:1px solid var(--line);border-radius:10px 0 0 10px;font:inherit;font-size:.9rem}
+.search-inline input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+.search-inline button{padding:0 1rem;border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:0 10px 10px 0;cursor:pointer;font-family:inherit;font-size:.9rem}
+.search-inline button:hover{background:var(--brand-deep);border-color:var(--brand-deep)}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* article list */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.post-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tagline{font-size:.74rem;letter-spacing:1px;color:var(--brand-2);font-weight:700}
+.post h3{margin:0;font-size:1.02rem;line-height:1.5}
+.post p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.post-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px solid var(--line);padding-top:.7rem;margin-top:.3rem;font-size:.82rem;color:var(--muted)}
+.act{display:inline-flex;align-items:center;gap:.3rem;background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s}
+.act:hover{border-color:#b9d2ff;color:var(--brand-deep);background:#f2f7ff}
+.act[aria-pressed="true"]{background:#e8f1ff;border-color:#9ec2ff;color:var(--brand-deep);font-weight:600}
+.act.fav[aria-pressed="true"]{background:#fff1e8;border-color:#ffbb96;color:#c2410c}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.2rem .3rem;color:var(--muted);font-size:.86rem}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#f2f7ff;color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f8fbff}
+tbody tr:last-child td{border-bottom:none}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s}
+details[open]{border-color:#b9d2ff;box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:.85rem 0;font-weight:600;list-style:none;position:relative;padding-right:2rem;font-size:.96rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:.2rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.25rem;font-weight:700;transition:.2s}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* about / brand strip */
+.strip{background:linear-gradient(135deg,#0b1f3f,#12325e);color:#dbe7fb;border-radius:22px;padding:clamp(1.6rem,3.5vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.strip h2{color:#fff;font-size:clamp(1.2rem,.95rem+.95vw,1.7rem);margin:.3rem 0 .7rem}
+.strip p{color:#b9cbe6;margin:0 0 .9rem;font-size:.94rem}
+.strip .kicker{color:#7fe3d6}
+.strip-facts{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem .9rem}
+.fact b{display:block;font-size:1.2rem;color:#fff}
+.fact span{font-size:.78rem;color:#a9bede}
+
+/* toast + modal */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,2rem);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(9,18,32,.55);display:none;place-items:center;padding:1.2rem;z-index:400}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem 1.6rem 1.3rem;box-shadow:var(--shadow-lg);position:relative;max-height:86vh;overflow:auto}
+.modal-box h3{margin:.2rem 0 .7rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.92rem;margin:0 0 .8rem}
+.modal-close{position:absolute;right:.8rem;top:.7rem;border:none;background:#f2f5fa;color:var(--ink-2);width:34px;height:34px;border-radius:10px;cursor:pointer;font-size:1.05rem}
+.modal-close:hover{background:#e4ecf8}
+.modal-box textarea,.modal-box input{width:100%;font:inherit;font-size:.92rem;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;resize:vertical}
+.modal-box textarea:focus,.modal-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,235,.14)}
+
+/* footer */
+footer{background:#0a1424;color:#9fb2cc;padding:clamp(2.2rem,4vw,3.4rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:.3rem 0 .8rem}
+.foot-grid a{color:#9fb2cc;font-size:.9rem;display:block;padding:.18rem 0;transition:.2s}
+.foot-grid a:hover{color:#fff}
+.foot-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;margin-bottom:.7rem}
+.foot-brand .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;font-size:.78rem;color:#fff}
+.foot-brand p{font-weight:400}
+.foot-txt{font-size:.88rem;line-height:1.8;color:#8fa3bf;margin:0 0 .7rem}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7d90ab}
+.totop{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:200}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+@media (max-width:1024px){
+ .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+ .hero-figure{order:-1}
+ .feat{grid-template-columns:1fr}
+ .feat.rev .feat-media{order:0}
+ .strip{grid-template-columns:1fr}
+ .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+ .burger{display:flex}
+ .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.5rem 1.1rem 1rem;gap:.15rem;display:none;box-shadow:0 16px 30px rgba(15,27,45,.1)}
+ .nav.open{display:flex}
+ .nav a{padding:.72rem .5rem;font-size:.96rem}
+ .hdr-search{display:none}
+ .hdr-in{position:relative}
+}
+@media (max-width:640px){
+ .hero-stats{grid-template-columns:1fr 1fr}
+ .hero-stats > div:last-child{grid-column:span 2}
+ .foot-grid{grid-template-columns:1fr;gap:1.3rem}
+ .strip-facts{grid-template-columns:1fr 1fr}
+ .cards{gap:.85rem}
+ .posts{gap:.85rem}
+}
+@media (prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="九幺视频破解板首页">
+      <span class="mark" aria-hidden="true">九幺</span>
+      <span>九幺视频破解板</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#overview" class="active">产品概览</a>
+      <a href="#features">核心功能</a>
+      <a href="#guides">安装指南</a>
+      <a href="#compat">兼容对照</a>
+      <a href="#faq">常见问题</a>
+      <a href="#brand">关于我们</a>
+    </nav>
+    <form class="hdr-search" role="search" onsubmit="return false;">
+      <label for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索安装指南 / 功能解析" aria-label="站内搜索">
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">JIUYAO VIDEO · 桌面播放解析</span>
+        <h1 id="heroTitle">九幺视频破解板，让本地与网络视频<em>一次播放到位</em></h1>
+        <p class="lead">九幺视频破解板是一款面向桌面端用户的视频播放解析工具，聚焦多格式兼容、级联解析与离线缓存能力。本页整理九幺视频破解板下载安装流程、九幺视频播放器解析工具的特性对照以及常见问题的处理办法，帮助你在正式部署前把环境准备清楚。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#guides">查看安装指南</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>18 种</dt><dd>常见封装格式直接支持</dd></div>
+          <div><dt>3 级</dt><dd>级联解析链路可配置</dd></div>
+          <div><dt>60 fps</dt><dd>高码率片源稳定输出</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=70" alt="九幺视频破解板桌面播放器界面与视频解析流程示意" width="900" height="600" loading="eager">
+        <figcaption class="hero-badge"><i aria-hidden="true"></i>九幺视频破解板 · 播放与解析一体化</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="ovTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">产品概览</span>
+        <h2 id="ovTitle">九幺视频破解板是什么，适合谁使用</h2>
+        <p>九幺视频破解板定位为一个轻量的桌面播放与解析工作台。它不追求复杂的媒体资产管理，而是把「打开文件—识别封装—解析地址—稳定输出」这条最短路径做扎实，适合长期整理本地片源、经常切换网络播放源的内容创作者与技术爱好者。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">播</div>
+          <h3>统一播放入口</h3>
+          <p>把本地文件、局域网共享目录与网络地址放进同一个播放列表，九幺视频破解板会自动判断来源类型并选择对应的解码策略，减少在多个播放器之间来回切换的麻烦。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">析</div>
+          <h3>级联解析引擎</h3>
+          <p>九幺视频播放器解析工具内置三级解析链路，遇到失效地址时可以按顺序回退到备用线路，并在解析日志中标注每一步的耗时与返回状态，便于定位问题节点。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">兼</div>
+          <h3>格式兼容与硬解</h3>
+          <p>覆盖 MP4、MKV、FLV、TS、MOV、WebM 等主流封装，支持硬件解码加速。九幺视频破解板会根据显卡能力自动切换解码方式，在低配设备上也能维持流畅播放。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">存</div>
+          <h3>离线缓存管理</h3>
+          <p>支持对已解析的片源建立本地缓存，断网状态下依然可以回放。缓存目录、容量上限与清理策略均可自定义，九幺视频破解板也提供一键校验功能确认缓存完整性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="padding-top:0" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">核心功能</span>
+        <h2 id="featTitle">九幺视频破解板的三项关键能力</h2>
+        <p>功能设计围绕「少配置、可回溯、易复现」三个原则展开。下面用三组说明呈现九幺视频破解板在实际使用中的表现。</p>
+      </div>
+
+      <div class="feat" style="margin-bottom:3rem">
+        <div>
+          <span class="kicker">01 · 解析链路</span>
+          <h2>可配置的级联解析，失效自动回退</h2>
+          <p>在九幺视频播放器解析工具中，解析顺序以列表形式呈现，用户可以拖动调整优先级。当主线路返回超时或空响应时，工具会按顺序尝试备用线路，并把每一次尝试记录到解析日志中。日志保留了状态码、响应时长与最终命中的线路编号，出现问题时有据可查。</p>
+          <ul class="tick">
+            <li>主备线路数量不设上限，支持按场景分组保存</li>
+            <li>解析超时阈值可调，默认 8 秒，范围为 3～20 秒</li>
+            <li>解析失败时给出明确提示，而不是无响应的空白窗口</li>
+          </ul>
+        </div>
+        <figure class="feat-media" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="九幺视频播放器解析工具的解析日志与线路状态面板" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="feat rev" style="margin-bottom:3rem">
+        <div>
+          <span class="kicker">02 · 播放内核</span>
+          <h2>硬件解码优先，低配设备也能稳</h2>
+          <p>九幺视频破解板在启动时会检测当前设备的图形能力，优先启用硬件解码；当遇到不支持的编码组合时，自动降级到软件解码并给出提示。播放过程中可以随时查看解码器状态、已丢帧数与缓冲水位，避免「画面卡但不知道为什么卡」的困扰。</p>
+          <ul class="tick">
+            <li>H.264 / H.265 / VP9 / AV1 编码的直接播放支持</li>
+            <li>支持 60 fps 高帧率输出与可变帧率片源自适应</li>
+            <li>音轨与字幕轨道可独立切换，支持外挂字幕载入</li>
+          </ul>
+        </div>
+        <figure class="feat-media" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="桌面端视频播放器的高帧率播放与解码状态显示" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="feat">
+        <div>
+          <span class="kicker">03 · 缓存与校验</span>
+          <h2>离线缓存可校验，断网也能回放</h2>
+          <p>通过九幺视频破解板建立的本地缓存采用分片存储，播放时会优先读取已缓存片段。九幺视频破解板提供完整性校验入口，对分片做哈希比对，发现损坏片段就标记出来并支持单独重新获取，而不必整份重新缓存。</p>
+          <ul class="tick">
+            <li>缓存容量上限、存储位置与自动清理周期可自定义</li>
+            <li>分片级校验，损坏定位到具体片段区间</li>
+            <li>缓存目录支持迁移，迁移后自动重建索引</li>
+          </ul>
+        </div>
+        <figure class="feat-media" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="九幺视频破解板离线缓存分片存储与完整性校验示意" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">安装指南</span>
+        <h2 id="guideTitle">九幺视频破解板下载安装与部署要点</h2>
+        <p>下面按平台与场景筛选九幺视频破解板的安装说明，点击标签可切换，输入关键字可实时过滤条目。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="安装指南筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="windows" aria-pressed="false">Windows 桌面</button>
+        <button class="chip" type="button" data-filter="mac" aria-pressed="false">macOS</button>
+        <button class="chip" type="button" data-filter="nas" aria-pressed="false">局域网与 NAS</button>
+        <div class="search-inline">
+          <label for="guideSearch" style="position:absolute;left:-9999px">筛选安装说明</label>
+          <input id="guideSearch" type="search" placeholder="筛选：如 驱动 / 缓存 / 字幕">
+          <button id="guideClear" type="button">重置</button>
+        </div>
+      </div>
+
+      <div class="posts" id="guideList">
+        <article class="post" data-cat="windows">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=70" alt="Windows 桌面端安装九幺视频破解板前的驱动检查界面" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="tagline">WINDOWS 桌面</span>
+            <h3>安装前先核对显卡驱动版本</h3>
+            <p>九幺视频破解板的硬解能力依赖显卡驱动。建议在安装前确认驱动版本，安装完成后重启一次，让解码器列表重新枚举。若首次启动提示解码器不可用，可在设置面板中手动重新扫描。</p>
+            <div class="post-meta">
+              <button class="act like" type="button" aria-pressed="false" data-count="128">♡ <span>128</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="mac">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="macOS 系统上为九幺视频破解板授予安全权限的步骤" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="tagline">MACOS</span>
+            <h3>首次启动与安全权限授予</h3>
+            <p>在 macOS 上首次运行九幺视频破解板，需要在系统设置中确认应用来源并授予必要的文件访问权限，否则本地片源列表可能无法加载。授权完成后重启应用，播放列表会重新索引目录内容。</p>
+            <div class="post-meta">
+              <button class="act like" type="button" aria-pressed="false" data-count="96">♡ <span>96</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="nas">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=700&q=70" alt="局域网 NAS 与九幺视频破解板共享片源目录的连接配置" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="tagline">局域网与 NAS</span>
+            <h3>共享目录挂载与权限配置</h3>
+            <p>把 NAS 上的片源目录挂载到本机后，在九幺视频破解板中添加为媒体库路径即可。建议使用只读账号挂载，并固定局域网地址，避免设备重启后路径变化导致播放列表失效。</p>
+            <div class="post-meta">
+              <button class="act like" type="button" aria-pressed="false" data-count="74">♡ <span>74</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="windows">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=70" alt="九幺视频破解板缓存目录设置与容量上限配置界面" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="tagline">WINDOWS 桌面</span>
+            <h3>缓存目录迁移与容量规划</h3>
+            <p>默认缓存目录位于系统盘，长期使用容易挤占空间。建议把缓存目录指定到独立磁盘，并把容量上限设为可用空间的六成左右，九幺视频破解板会按设定的清理周期回收过期分片。</p>
+            <div class="post-meta">
+              <button class="act like" type="button" aria-pressed="false" data-count="61">♡ <span>61</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="mac">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70" alt="九幺视频播放器解析工具的外挂字幕载入与编码选择" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="tagline">MACOS</span>
+            <h3>外挂字幕载入与编码选择</h3>
+            <p>外挂字幕出现乱码时，通常是编码识别偏差。九幺视频播放器解析工具允许手动指定字幕编码，并在载入后预览前两行文本，确认无误再保存为默认设置，避免重复调整。</p>
+            <div class="post-meta">
+              <button class="act like" type="button" aria-pressed="false" data-count="83">♡ <span>83</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="nas">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="多设备共用解析线路列表时的同步配置说明" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="tagline">局域网与 NAS</span>
+            <h3>多设备共用解析线路列表</h3>
+            <p>同一局域网内的多台设备可以共用一份解析线路配置。导出配置文件后分发到各设备导入，九幺视频破解板会自动校验格式并在导入前预览差异，确认后再覆盖原有列表。</p>
+            <div class="post-meta">
+              <button class="act like" type="button" aria-pressed="false" data-count="57">♡ <span>57</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="guideEmpty">没有匹配的安装说明，试试更换关键词，例如「驱动」「缓存」「字幕」。</p>
+    </div>
+  </section>
+
+  <section id="compat" aria-labelledby="compatTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">兼容对照</span>
+        <h2 id="compatTitle">九幺视频破解板的环境要求与兼容对照</h2>
+        <p>下表整理了九幺视频破解板在不同系统环境下的推荐配置，供部署前参考。实际表现还会受到显卡驱动与片源码率的影响。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>九幺视频破解板推荐运行环境（2026 年 12 月更新）</caption>
+          <thead>
+            <tr><th scope="col">环境维度</th><th scope="col">基础可用</th><th scope="col">推荐配置</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>操作系统</td><td>Windows 10 / macOS 12</td><td>Windows 11 / macOS 14</td><td>更高版本可获得更完整的硬解支持</td></tr>
+            <tr><td>处理器</td><td>双核 2.0GHz</td><td>四核 2.8GHz 以上</td><td>高码率片源建议四核起步</td></tr>
+            <tr><td>内存</td><td>4GB</td><td>8GB 以上</td><td>同时开启多任务播放时建议 8GB</td></tr>
+            <tr><td>显卡</td><td>集成显卡</td><td>支持硬解的独立显卡</td><td>需保持驱动为较新版本</td></tr>
+            <tr><td>缓存空间</td><td>20GB</td><td>100GB 以上</td><td>九幺视频破解板缓存上限建议设为可用空间六成</td></tr>
+            <tr><td>网络</td><td>10Mbps</td><td>50Mbps 以上</td><td>级联解析回退需要稳定链路</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="color:var(--muted);font-size:.9rem;margin-top:1rem">提示：若九幺视频播放器解析工具在解析阶段频繁超时，优先排查网络抖动与超时阈值设置，再考虑调整线路顺序。</p>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于九幺视频破解板的常见疑问</h2>
+        <p>以下问题来自日常使用反馈，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>九幺视频破解板首次启动提示解码器不可用怎么办？</summary>
+          <p>这类提示多数与显卡驱动版本偏旧有关。先更新驱动并重启系统，再进入设置面板执行一次解码器重新扫描。如果仍然提示不可用，可以临时切换到软件解码确认播放是否正常，从而判断问题出在硬解链路而非片源本身。</p>
+        </details>
+        <details>
+          <summary>级联解析中主线路一直超时，需要把超时阈值调大吗？</summary>
+          <p>不一定。超时阈值过大反而会拖慢整体回退速度。建议先看解析日志中每一条线路的响应时长，如果主线路稳定在阈值边缘，可以适度上调到 10 秒；如果长期无响应，更合理的做法是调整线路优先级，把稳定的线路前置。</p>
+        </details>
+        <details>
+          <summary>九幺视频破解板的缓存会占用太多磁盘空间吗？</summary>
+          <p>缓存占用由容量上限与清理周期共同控制。把上限设为所在磁盘可用空间的六成左右，并保持自动清理开启，通常不会出现空间被占满的情况。缓存目录支持迁移，迁移后九幺视频破解板会自动重建索引，不需要重新缓存。</p>
+        </details>
+        <details>
+          <summary>为什么同一片源在别的播放器流畅，在这里却掉帧？</summary>
+          <p>先检查解码器状态是否为硬件解码。若已启用硬解仍掉帧，可查看缓冲水位与丢帧计数，判断是解码瓶颈还是网络波动。九幺视频播放器解析工具提供的实时状态面板会标注当前解码器与帧率，便于快速定位。</p>
+        </details>
+        <details>
+          <summary>外挂字幕乱码，应该从哪几项开始排查？</summary>
+          <p>优先确认字幕文件编码是否为 UTF-8，若不是，在载入时手动指定编码并预览文本。其次检查字幕与视频的时间轴偏移设置是否被误改。两项确认无误后，把当前设置保存为默认，避免下次重复调整。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <span class="kicker">关于我们</span>
+          <h2 id="brandTitle">九幺视频破解板团队与产品理念</h2>
+          <p>九幺视频破解板自 2021 年立项，最初只是几位开发者为了统一本地片源播放体验而写的小工具。随着使用场景扩展到局域网共享与多线路解析，团队把可回溯、可配置、可复现作为长期方向，希望每一次播放异常都能被解释清楚，而不是停留在「再试一次」。</p>
+          <p>我们坚持把解析日志、解码器状态与缓存校验这些「看得见的部分」交给用户，让九幺视频播放器解析工具的使用过程足够透明。产品更新以季度为节奏发布，重要改动均在更新说明中完整列出。</p>
+          <a class="btn btn-primary" href="#top">返回页面顶部</a>
+        </div>
+        <div class="strip-facts">
+          <div class="fact"><b>2021</b><span>项目立项年份</span></div>
+          <div class="fact"><b>18</b><span>支持封装格式</span></div>
+          <div class="fact"><b>3 级</b><span>级联解析链路</span></div>
+          <div class="fact"><b>60fps</b><span>高帧率输出能力</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true">九幺</span>九幺视频破解板</div>
+        <p class="foot-txt">九幺视频破解板品牌官网，提供九幺视频播放器解析工具的功能说明、下载安装指引与兼容性对照，帮助用户搭建稳定可回溯的桌面播放解析环境。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <a href="#overview">产品概览</a>
+        <a href="#features">核心功能</a>
+        <a href="#compat">兼容对照</a>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <a href="#guides">安装指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#brand">关于我们</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="mailto:support@jiuyao-video.cn">support@jiuyao-video.cn</a>
+        <a href="#top">返回顶部</a>
+        <a href="#" id="reportLink">问题反馈</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 九幺视频破解板 · 保留所有权利</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">提交问题反馈</h3>
+    <p>请描述你在使用九幺视频破解板时遇到的问题，我们会按类别整理到后续版本的改进清单中。</p>
+    <label for="reportContact" style="font-size:.86rem;color:var(--muted)">联系邮箱（选填）</label>
+    <input id="reportContact" type="email" placeholder="name@example.com">
+    <label for="reportText" style="font-size:.86rem;color:var(--muted)">问题描述</label>
+    <textarea id="reportText" rows="4" placeholder="例如：级联解析在第二条线路超时后没有回退"></textarea>
+    <button class="btn btn-primary" id="reportSubmit" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.getBoundingClientRect().top + window.scrollY <= pos) idx = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制到剪贴板'); },
+        function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); toast('本页链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 安装指南筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#guideList .post'));
+  var guideSearch = document.getElementById('guideSearch');
+  var guideEmpty = document.getElementById('guideEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (guideSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var catOk = currentFilter === 'all' || c.getAttribute('data-cat') === currentFilter;
+      var textOk = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    guideEmpty.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  guideSearch.addEventListener('input', applyFilter);
+  document.getElementById('guideClear').addEventListener('click', function(){
+    guideSearch.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){ n -= 1; btn.setAttribute('aria-pressed','false'); btn.textContent = '♡ '; }
+      else { n += 1; btn.setAttribute('aria-pressed','true'); btn.textContent = '♥ '; }
+      btn.setAttribute('data-count', n);
+      btn.appendChild(span);
+      span.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      toast(pressed ? '已取消收藏' : '已加入收藏列表');
+    });
+  });
+
+  /* 站内搜索提示 */
+  var siteSearch = document.getElementById('siteSearch');
+  siteSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var q = siteSearch.value.trim();
+      if(!q){ toast('请输入要搜索的关键词'); return; }
+      document.getElementById('guideSearch').value = q;
+      applyFilter();
+      document.getElementById('guides').scrollIntoView({behavior:'smooth'});
+      toast('已在安装指南中筛选「' + q + '」');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('reportModal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('reportText').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('reportLink').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(txt.length < 5){ toast('请补充更具体的问题描述'); return; }
+    closeModal();
+    document.getElementById('reportText').value = '';
+    document.getElementById('reportContact').value = '';
+    toast('反馈已提交，感谢你的补充');
+  });
+})();
+</script>
+</body>
+</html>
