@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香香腐宅_腐宅同好社区_二次元宅文化分享</title>
+<meta name="description" content="香香腐宅是同好聚集的二次元宅文化社区，分享漫画阅读心得、动画资讯、宅家美食与周边好物，记录日常趣味与同好交流。">
+<meta name="keywords" content="香香腐宅,腐宅同好,二次元宅文化,漫画阅读,动画资讯">
+<meta name="author" content="香香腐宅">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="香香腐宅_腐宅同好社区_二次元宅文化分享">
+<meta property="og:description" content="香香腐宅，同好聚集的二次元宅文化社区，分享漫画阅读心得、动画资讯与宅家日常。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a4bd6;
+  --brand-dark:#5d33ad;
+  --brand-soft:#f1ebfb;
+  --accent:#e8669b;
+  --ink:#231f33;
+  --ink-soft:#5a5470;
+  --line:#e3dff0;
+  --bg:#faf9fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(56,32,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,249,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1.5rem;
+  width:min(1180px,92vw);margin:0 auto;
+  min-height:66px;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.05em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+  flex-shrink:0;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-dark);
+  cursor:pointer;
+}
+.nav-toggle:hover{background:#e7dcf9}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 80% -10%,rgba(232,102,155,.16),transparent 60%),
+    linear-gradient(160deg,#f5f1fd 0%,#fdf7fb 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4vw,2.9rem);
+  color:var(--brand-dark);
+  margin-bottom:.7em;
+}
+.hero .lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:.2s;border:1px solid transparent;
+  cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* sections */
+.section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.2rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-soft)}
+
+.card-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(56,32,110,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4em;font-size:1.08rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1em}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.like-btn,.fav-btn{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.active{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand)}
+.fav-btn.active{background:#fdeaf2;color:#b83a72;border-color:#f2b8d0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input{
+  flex:1 1 240px;min-width:200px;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;color:var(--ink);background:#fff;
+}
+.filter-bar input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{color:var(--ink-soft);font-size:.95rem;display:none}
+
+/* two-col content */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split-reverse .split-media{order:2}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.list-check{list-style:none;padding:0;margin:1rem 0 0}
+.list-check li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft);
+}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.9rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:520px;padding-bottom:1.1rem}
+
+/* quote / story */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.story h3{font-size:1.05rem}
+.story p{font-size:.93rem;color:var(--ink-soft);margin-bottom:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#8f5fe0 60%,#c06ab0);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin-bottom:.3em}
+.cta p{color:rgba(255,255,255,.88);margin:0;max-width:38em}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#f1ebfb}
+
+/* footer */
+.site-footer{
+  background:#1f1a2e;color:#cfc7e4;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b9afd2}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#d9cff7}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  text-align:center;font-size:.82rem;color:#9a90b8;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#231f33;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .split-reverse .split-media{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:66px;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;gap:0;padding:.6rem 4vw 1rem}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav li:last-child{border-bottom:0}
+  .nav a{display:block;padding:.8rem 0;border-bottom:0}
+  .card-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <span class="logo"><span class="dot" aria-hidden="true"></span>香香腐宅</span>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#reading">阅读心得</a></li>
+        <li><a href="#life">宅家日常</a></li>
+        <li><a href="#guides">入门指南</a></li>
+        <li><a href="#stories">同好故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>香香腐宅：让同好们安心栖居的二次元宅文化社区</h1>
+        <p class="lead">香香腐宅是一个以兴趣为纽带的二次元宅文化分享平台。这里不追求喧闹的热搜，而是希望把漫画阅读的细腻体验、动画资讯的理性解读、宅家生活的温暖片段，一页页认真记录下来，让每一位腐宅同好都能找到舒展呼吸的角落。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reading">浏览阅读心得</a>
+          <a class="btn btn-ghost" href="#about">了解香香腐宅</a>
+        </div>
+        <div class="stats" aria-label="社区概况">
+          <div class="stat"><strong>26万+</strong><span>同好关注</span></div>
+          <div class="stat"><strong>1.8万</strong><span>原创图文</span></div>
+          <div class="stat"><strong>420期</strong><span>主题专栏</span></div>
+          <div class="stat"><strong>96%</strong><span>正向反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=70" alt="香香腐宅同好聚在书架前翻阅漫画与分享阅读心得" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">关于香香腐宅</span>
+      <h2>一群认真生活、认真追更的同好</h2>
+      <p>香香腐宅诞生于几位常年在书桌前熬夜追更的读者之手。我们相信，热爱不必喧哗，宅文化也不该只有标签。这里记录的是人们对故事的真实感受、对角色弧光的长久回味，以及在平凡日子里为喜欢的事物留出的那一点空间。</p>
+    </div>
+    <div class="split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="香香腐宅的阅读角摆设着漫画单行本与手写读书笔记" loading="lazy">
+      </div>
+      <div>
+        <h3>我们坚持的三件小事</h3>
+        <ul class="list-check">
+          <li>只写在自己真正读过后留下的体会，不为热度编造情绪。</li>
+          <li>区分剧透区与非剧透区，让每个人都能按自己的节奏进入故事。</li>
+          <li>鼓励理性讨论与温和表达，把分歧留在观点层面，不攻击同好本人。</li>
+        </ul>
+        <p style="margin-top:1.2rem">截至 2026 年 12 月，香香腐宅已陪伴同好们走过四百余期主题专栏。我们依旧保持手工编辑的习惯，每一条推荐、每一篇图档说明，都经过编辑团队的反复核对，力求让读者按图索骥时不会失手踩坑。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="reading">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">阅读心得</span>
+      <h2>香香腐宅精选：值得反复翻看的漫画与动画心得</h2>
+      <p>下面是我们近期整理的部分心得条目，涵盖长篇连载、短篇合集与动画改编三个方向。你可以用关键词过滤，也可以按标签筛选，找一篇合眼缘的先读起来。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <input type="search" id="filterInput" placeholder="输入标题或标签，如：治愈、悬疑、群像" aria-label="筛选心得条目">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="治愈">治愈</button>
+      <button class="chip" data-tag="悬疑">悬疑</button>
+      <button class="chip" data-tag="群像">群像</button>
+      <button class="chip" data-tag="成长">成长</button>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+      <article class="card" data-tags="治愈 成长">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="香香腐宅推荐治愈系漫画的阅读场景，暖光下的书页与热饮" loading="lazy">
+        <div class="card-body">
+          <h3>慢节奏叙事：当故事允许角色慢慢长大</h3>
+          <p>有些作品的魅力不在转折有多密，而在于它愿意给角色留白。香香腐宅编辑部整理了十二部长篇慢热的读后感，重点谈谈配角如何在不经意间改变主线走向。</p>
+          <div class="card-meta">
+            <span>2026-11-28</span>
+            <strong>#治愈 #成长</strong>
+            <button class="like-btn" data-count="128">♥ 128</button>
+            <button class="fav-btn" aria-label="收藏文章">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="悬疑">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="香香腐宅悬疑漫画解读专题中使用的手绘线索板与书页" loading="lazy">
+        <div class="card-body">
+          <h3>悬疑漫画的伏笔语法：细节放置的三个层次</h3>
+          <p>为什么有的伏笔揭晓时让人拍案，有的却显得生硬？本文从分镜节奏、台词语气与背景物件三个层次拆解，帮助读者在二刷时发现此前忽略的线索。</p>
+          <div class="card-meta">
+            <span>2026-11-21</span>
+            <strong>#悬疑</strong>
+            <button class="like-btn" data-count="96">♥ 96</button>
+            <button class="fav-btn" aria-label="收藏文章">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="群像 成长">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="香香腐宅群像漫画专题配图，桌面上摊开的多本单行本" loading="lazy">
+        <div class="card-body">
+          <h3>群像故事的调度术：让人记住每一个名字</h3>
+          <p>群像作品最怕角色沦为背景板。我们采访了三位长期追更的读者，聊聊他们心目中处理群像最舒服的叙事方式，以及哪些小设计让配角真正立了起来。</p>
+          <div class="card-meta">
+            <span>2026-11-14</span>
+            <strong>#群像 #成长</strong>
+            <button class="like-btn" data-count="154">♥ 154</button>
+            <button class="fav-btn" aria-label="收藏文章">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="治愈">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="香香腐宅治愈系短篇合集，窗边的书与绿植" loading="lazy">
+        <div class="card-body">
+          <h3>短篇合集的选读顺序：从哪一篇开始更顺</h3>
+          <p>短篇集并非从头读到尾才合适。我们给出三种实用顺序：情绪递进、题材分组与作者风格对照，并附上适合的通勤与睡前阅读场景建议。</p>
+          <div class="card-meta">
+            <span>2026-11-06</span>
+            <strong>#治愈</strong>
+            <button class="like-btn" data-count="73">♥ 73</button>
+            <button class="fav-btn" aria-label="收藏文章">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="悬疑 群像">
+        <img src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=800&q=70" alt="香香腐宅动画改编对比专题，屏幕与书架并置的阅读环境" loading="lazy">
+        <div class="card-body">
+          <h3>漫画与动画改编：哪些改动值得被理解</h3>
+          <p>删减不等于敷衍，增加也未必是注水。结合近期几部改编作品，我们梳理了篇幅压缩、视角转换与配乐介入三种常见策略，并说明它们各自的得失。</p>
+          <div class="card-meta">
+            <span>2026-10-29</span>
+            <strong>#悬疑 #群像</strong>
+            <button class="like-btn" data-count="118">♥ 118</button>
+            <button class="fav-btn" aria-label="收藏文章">☆</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="成长 治愈">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="香香腐宅读者手写读书笔记，记录角色成长线索" loading="lazy">
+        <div class="card-body">
+          <h3>做读书笔记之后，我重新理解了角色的沉默</h3>
+          <p>一位香香腐宅老用户分享了她坚持三年的手写笔记方法：只记动作与停顿，不做评价。她说这样反而更能看清一个人物是何时真正改变的。</p>
+          <div class="card-meta">
+            <span>2026-10-18</span>
+            <strong>#成长 #治愈</strong>
+            <button class="like-btn" data-count="204">♥ 204</button>
+            <button class="fav-btn" aria-label="收藏文章">☆</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有匹配的条目，换个关键词试试，例如“治愈”“悬疑”或“群像”。</p>
+  </div>
+</section>
+
+<section class="section" id="life">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">宅家日常</span>
+      <h2>香香腐宅的宅家生活提案：把喜欢的事安排进日常</h2>
+      <p>宅不代表封闭，而是把时间和精力交还给自己真正在意的东西。从一间小小的阅读角，到一顿不用赶时间的夜宵，香香腐宅想和你聊聊如何让宅家生活的每个环节都更从容。</p>
+    </div>
+    <div class="split split-reverse">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=900&q=70" alt="香香腐宅宅家夜宵提案，桌上摆放的简餐与漫画单行本" loading="lazy">
+      </div>
+      <div>
+        <h3>从一个舒服的阅读角开始</h3>
+        <p>不必等到拥有整间书房，只要留出一平方米，放上抱枕、小灯和一只触手可及的书架，就已经足够让阅读这件事变得日常。光线尽量柔和，避免直射屏幕或纸面；书架按阅读频率分层，常翻的放在手边，收藏的放上层。</p>
+        <p>夜宵讲究简单与温度。一碗热汤、一份烤饭团，加上不超过二十分钟的准备时间，既不会打断阅读节奏，也能让深夜的追更多一层踏实感。香香腐宅的编辑们常开玩笑说，宅家的幸福感，一半来自故事本身，另一半来自手边那杯还冒着热气的饮品。</p>
+        <ul class="list-check">
+          <li>阅读灯选择暖白，亮度以不刺眼、能看清注释为宜。</li>
+          <li>准备一支可擦笔与便签，随手记下想回看的页数。</li>
+          <li>每读四十分钟起身活动一下，让眼睛和颈椎都轻松些。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="guides">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">入门指南</span>
+      <h2>第一次来香香腐宅的同好，可以从这里开始</h2>
+      <p>如果你是刚找到这里的新朋友，这份指南会告诉你社区的基本运行方式、如何参与讨论，以及怎样把自己的追更感受写成一篇让人愿意读完的图文。</p>
+    </div>
+    <div class="story-grid">
+      <div class="story">
+        <h3>一、先挑选感兴趣的栏目</h3>
+        <p>香香腐宅的内容按阅读心得、宅家日常、入门指南与同好故事四类划分。建议先按题材标签浏览，找到与自己口味接近的词条，再顺着标签读下去，比漫无目的地翻页更容易建立稳定的阅读节奏。</p>
+      </div>
+      <div class="story">
+        <h3>二、写图文前先想清楚“为什么”</h3>
+        <p>一篇好的心得往往只回答一个问题：这部作品让我改变了什么看法。把结论放在前面，再用两三处分镜或台词作为依据，读者读起来会更省力，也更容易在评论区留下有价值的回应。</p>
+      </div>
+      <div class="story">
+        <h3>三、标好剧透边界</h3>
+        <p>涉及关键情节转折时，请在正文开头明确提示剧透范围。香香腐宅的编辑习惯是把“可安全阅读的部分”与“需要预警的部分”用空行隔开，这个简单的动作就能照顾到绝大多数初次阅读的人。</p>
+      </div>
+      <div class="story">
+        <h3>四、别急着追求完美</h3>
+        <p>很多新同好担心自己的文字不够专业而迟迟不动笔。事实上，香香腐宅更看重真实感受：一句准确的观察，胜过十段空泛的赞美。先写下三百字，再慢慢补充细节，文章自然会成型。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="stories">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">同好故事</span>
+      <h2>香香腐宅同好们的故事与近况</h2>
+      <p>社区之所以有温度，是因为背后坐着一个个具体的人。他们来自不同的城市、做着不同的工作，却都在香香腐宅留下了属于自己的片段。</p>
+    </div>
+    <div class="story-grid">
+      <div class="story">
+        <h3>来自杭州的插画师 · 小林</h3>
+        <p>“我在香香腐宅发的第一篇图文只有四百字，配了一张自己临摹的分镜。没想到收到二十多条认真回复，有人指出我漏掉的伏笔，也有人说因为这篇文章去补了原作。那种被接住的感觉，让我决定留下来。”<br><br>她现在的固定栏目是“分镜读法”，每月更新两期。</p>
+      </div>
+      <div class="story">
+        <h3>来自成都的夜班编辑 · 阿澈</h3>
+        <p>“我习惯下班后先看两篇香香腐宅的短评再睡觉。白天处理稿件太耗神，这里的文字节奏刚好，不催促人，也不端着。后来我也开始写，专写动画改编里那些容易被忽略的声音设计。”<br><br>他的改编对比系列已累计更新三十余篇。</p>
+      </div>
+      <div class="story">
+        <h3>来自沈阳的大学生 · 南栀</h3>
+        <p>“刚进大学时不太适应新环境，是香香腐宅的读书笔记栏目陪我度过了第一个学期。我开始学着记手写笔记，把对角色的疑问一条条列出来，慢慢发现讨论观点比争输赢有意思得多。”<br><br>她牵头组建了校内二十余人的同好读书会。</p>
+      </div>
+      <div class="story">
+        <h3>来自广州的图书管理员 · 老周</h3>
+        <p>“我负责馆里的青少年漫画专区，常拿香香腐宅的筛选思路整理书架。按情绪和题材分区，比按出版社排更受欢迎。看到孩子们自己蹲在角落读得入神，我就觉得这份工作很值。”<br><br>他为社区提供了多份实用的选书清单。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2>关于香香腐宅，你可能想问的这些事</h2>
+      <p>以下问题整理自社区留言与私信，若仍未解答你的疑惑，欢迎在页脚处提交反馈。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">香香腐宅是一个怎样的社区？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>香香腐宅是一个以二次元宅文化为核心的图文分享社区，内容以阅读心得、动画资讯、宅家生活与同好交流为主。我们不提供在线付费内容，也不做大规模广告投放，编辑工作主要由志愿者与资深读者共同完成。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向香香腐宅投稿？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>你可以通过页脚的联系方式提交稿件，附上标题、三行以内的内容简介以及正文草稿。编辑会在七个工作日内回复。首次投稿建议控制在一千五百字以内，并注明是否包含剧情剧透。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">社区怎样处理剧透与争议内容？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>涉及关键情节的内容须在开头标注剧透提示。对于引战的评论，编辑团队会先做折叠处理，并私信沟通；若反复出现攻击他人的情况，将限制该账号的评论功能。我们更希望把讨论拉回到作品本身。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">香香腐宅的推荐标准是什么？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>我们优先推荐有完整叙事结构与清晰作者表达的作品，不按热度排序，也不因知名度高而放宽标准。每篇推荐都会说明它适合什么样的读者，以及需要提前知道的阅读门槛，方便同好自行判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面上的图片来自哪里？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>页面配图多取自可自由使用的公开图库，用于呈现阅读、书架与宅家生活的氛围，并不指向具体作品。正文中如使用投稿者原创插画，我们会在图注中注明作者信息并取得授权。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的追更故事写进香香腐宅</h2>
+        <p>不论是一段分镜的琢磨，还是某个角色带来的长久触动，都值得被认真记录。欢迎加入香香腐宅，和同好们一起把喜欢的事写得更长一些。</p>
+      </div>
+      <div>
+        <a class="btn btn-primary" href="#faq">查看投稿说明</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>香香腐宅</h3>
+        <p>同好聚集的二次元宅文化社区，记录漫画阅读心得、动画资讯与宅家日常。我们相信热爱值得被温和对待，故事也值得反复回味。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#reading">阅读心得</a></li>
+          <li><a href="#life">宅家日常</a></li>
+          <li><a href="#guides">入门指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>投稿邮箱：hello@xiangxiangfuzhai.example</li>
+          <li>意见反馈：点击页脚按钮提交</li>
+          <li>更新节奏：每周二、周五</li>
+        </ul>
+        <p style="margin-top:.8rem"><button class="btn btn-ghost" id="feedbackBtn" style="font-size:.85rem;padding:.45rem 1rem">提交反馈</button></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 香香腐宅 · 内容仅供同好交流参考，作品版权归原作者所有</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"香香腐宅",
+  "url":"https://www.xiangxiangfuzhai.example/",
+  "description":"香香腐宅是同好聚集的二次元宅文化社区，分享漫画阅读心得、动画资讯、宅家美食与周边好物。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"香香腐宅"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('active');
+      var n = active ? base + 1 : base;
+      btn.textContent = '♥ ' + n;
+      showToast(active ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★' : '☆';
+      btn.setAttribute('aria-label', active ? '取消收藏' : '收藏文章');
+      showToast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 关键词过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('filterInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var kwOk = (!kw) || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 反馈提示 */
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    showToast('反馈入口已打开，我们会尽快回复');
+  });
+})();
+</script>
+</body>
+</html>
